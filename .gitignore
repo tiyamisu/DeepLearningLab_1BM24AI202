@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hugging Face / dataset caches (re-downloaded automatically)
+.cache/
+huggingface/
+data/
+
+# Smoke-test output (not part of the submission)
+outputs_smoke/
+models_smoke/
