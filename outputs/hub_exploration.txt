@@ -1,0 +1,68 @@
+What is the Hugging Face Hub?
+  A public platform (huggingface.co) that hosts versioned Git repositories of
+  MODELS, DATASETS and demo Spaces. Every repository has a README that acts as
+  its documentation: a "model card" for models and a "dataset card" for datasets,
+  with YAML metadata (license, tags, task, datasets used, metrics) followed by
+  free text (description, intended use, limitations, training details).
+  - `datasets` library : load_dataset("<owner>/<name>") downloads + caches a dataset.
+  - `huggingface_hub`  : HfApi / ModelCard / DatasetCard to search and read metadata.
+  No account or token is needed for public repositories.
+
+--- Dataset repository ---
+  Repository id : uoft-cs/cifar10
+  Downloads (30d): 330389   Likes: 141
+  Tags          : task_categories:image-classification, annotations_creators:crowdsourced, language_creators:found, multilinguality:monolingual, source_datasets:extended|other-80-Million-Tiny-Images, language:en, license:unknown, size_categories:10K<n<100K, format:parquet, modality:image, library:datasets, library:pandas
+  card.pretty_name     : Cifar10
+  card.license         : ['unknown']
+  card.task_categories : ['image-classification']
+  card.size_categories : ['10K<n<100K']
+  card.language        : ['en']
+  Dataset card text (first 600 chars):
+    # Dataset Card for CIFAR-10
+    
+    ## Table of Contents
+    - [Dataset Description](#dataset-description)
+      - [Dataset Summary](#dataset-summary)
+      - [Supported Tasks and Leaderboards](#supported-tasks-and-leaderboards)
+      - [Languages](#languages)
+    - [Dataset Structure](#dataset-structure)
+      - [Data Instances](#data-instances)
+      - [Data Fields](#data-fields)
+      - [Data Splits](#data-splits)
+    - [Dataset Creation](#dataset-creation)
+      - [Curation Rationale](#curation-rationale)
+      - [Source Data](#source-data)
+      - [Annotations](#annotations)
+      - [Personal and Sensitive Information](#personal-and-sensitive-inf
+
+--- Public image-classification model repository (CIFAR-10) ---
+  Search results (top): spolivin/cnn-cifar10, junler/simple-cnn-cifar10-lite, luantber/k_cnn_cifar10, Eraly-ml/cifar10-cnn-ai-made, HBEKS/CIFAR10-custom-cnn
+
+  Selected model : spolivin/cnn-cifar10
+  pipeline_tag   : image-classification
+  library        : None
+  license        : mit
+  datasets       : not stated
+  metrics        : not stated
+  architectures  : not in config  model_type: n/a
+
+  [Architecture / model description]
+    - **Architecture:** ResNet
+    - **Input shape:** 3x32x32
+    - **Output classes:** 10
+    - **Parameters:** 272,474
+    - **Dataset:** CIFAR-10
+    
+    More details can be found in the `config.json` file inside this repository and the original [git repository](https://github.com/spolivin/cifar10-website/blob/master/nn_dev/pytorch_models/architectures.py) from which the model originated.
+
+  [Intended use]
+    (this model card has no section with that heading)
+
+  [Limitations / bias / risks]
+    (this model card has no section with that heading)
+
+  [Training details]
+    (this model card has no section with that heading)
+
+  Note: this Hub model is only for reading documentation. The CNN trained in this
+  lab is built and trained from scratch in section 6/7.

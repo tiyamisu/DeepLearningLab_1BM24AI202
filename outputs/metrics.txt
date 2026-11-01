@@ -1,0 +1,25 @@
+Subset sizes (train/val/test): (10000, 2000, 2000)
+Epochs: 20  Batch size: 64  LR: 0.001  Seed: 42
+Best epoch (validation accuracy): 14
+Test loss: 1.3423
+Test accuracy: 0.6200
+
+              precision    recall  f1-score   support
+
+    airplane     0.6364    0.6584    0.6472       202
+  automobile     0.7784    0.7059    0.7404       204
+        bird     0.3702    0.5272    0.4350       184
+         cat     0.5029    0.3707    0.4268       232
+        deer     0.5647    0.5189    0.5408       185
+         dog     0.5797    0.5530    0.5660       217
+        frog     0.6933    0.7879    0.7376       198
+       horse     0.6304    0.6667    0.6480       174
+        ship     0.7701    0.6907    0.7283       194
+       truck     0.7418    0.7524    0.7470       210
+
+    accuracy                         0.6200      2000
+   macro avg     0.6268    0.6232    0.6217      2000
+weighted avg     0.6273    0.6200    0.6203      2000
+
+macro avg precision=0.6268 recall=0.6232 f1=0.6217
+weighted avg precision=0.6273 recall=0.6200 f1=0.6203

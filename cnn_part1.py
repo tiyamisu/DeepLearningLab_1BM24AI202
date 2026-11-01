@@ -676,7 +676,7 @@ def module5_data(raw, args, n_train, n_val, n_test):
     # step-by-step RGB image -> tensor demonstration
     from PIL import Image
     pil = Image.fromarray(xtr[0])
-    arr = np.asarray(pil)
+    arr = np.asarray(pil).copy()
     t01 = torch.from_numpy(arr).permute(2, 0, 1).float() / 255.0
     tn = (t01 - mean.view(3, 1, 1)) / std.view(3, 1, 1)
     print("\n  RGB image -> tensor (first training image):")
