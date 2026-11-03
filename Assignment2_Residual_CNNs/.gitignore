@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+# dataset cache is stored outside the repo; just in case a local copy is made:
+data/
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+# smoke-test output (not part of the submission)
+outputs_smoke/
+models_smoke/
