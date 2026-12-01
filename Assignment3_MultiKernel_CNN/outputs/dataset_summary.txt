@@ -1,0 +1,14 @@
+Official AG News: train=108000, validation=12000, test=7600
+Vocabulary size (training text only): 43659
+Train class distribution:
+  World: 27000
+  Sports: 27000
+  Business: 27000
+  Sci/Tech: 27000
+
+Example training articles:
+  [Sports] 10 seconds that change everything ATHENS - Ten seconds. Barely time enough to tie a shoe, wash a glass, get the paper off the porch. But when the moment comes, and eight men kneel at their blocks and peer down the empty, waiting track, it is as if the entire Olympics stop to watch.
+  [Sports] Charline Labonte rises to challenge Charline Labonte has served notice she wants to become the next starting goaltender of the Canadian women #39;s hockey team. The 22-year-old from Boisbriand, Que.
+  [Business] Ex-El Paso Traders Plead Guilty to False Reports Two more former natural gas traders for El Paso Corp. have pleaded guilty to reporting bogus deals in a widening investigation of the industry, the US Attorney #39;s Office said.
+  [Sports] Brit deal  #39;one year only Even if British and French grands prix are held next year, negotiations will go back to square-one when a 2006 deal is mooted. Minardi #39;s Paul Stoddart said an eleventh hour teams #39; agreement to stage the voluntary 
+  [Sports] Signed, Sealed, Delivered CHICAGO - The Cubs and shortstop Nomar Garciaparra have agreed to terms on a one-year deal worth \$8 million. No option years were added to the contract.

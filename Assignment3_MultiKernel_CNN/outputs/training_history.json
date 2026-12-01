@@ -1,0 +1,113 @@
+{
+  "Mean-Pooled Baseline": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4032287018078345,
+      "train_accuracy": 0.8743703703703704,
+      "validation_loss": 0.23921801141897836,
+      "validation_accuracy": 0.9220833333333334
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.19379278964025004,
+      "train_accuracy": 0.9363425925925926,
+      "validation_loss": 0.22966671617825826,
+      "validation_accuracy": 0.9231666666666667
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.14278116280502742,
+      "train_accuracy": 0.9521018518518518,
+      "validation_loss": 0.24117903931935628,
+      "validation_accuracy": 0.92175
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11260837389804698,
+      "train_accuracy": 0.9610277777777778,
+      "validation_loss": 0.26525771101315815,
+      "validation_accuracy": 0.9180833333333334
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.08080429448904815,
+      "train_accuracy": 0.9714351851851852,
+      "validation_loss": 0.2926428015232086,
+      "validation_accuracy": 0.9170833333333334
+    }
+  ],
+  "Multi-Kernel CNN": [
+    {
+      "epoch": 1,
+      "train_loss": 0.40347168221297086,
+      "train_accuracy": 0.8595277777777778,
+      "validation_loss": 0.24033529829978942,
+      "validation_accuracy": 0.92075
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1691912170957636,
+      "train_accuracy": 0.9438333333333333,
+      "validation_loss": 0.2290404649178187,
+      "validation_accuracy": 0.9240833333333334
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10030070188531169,
+      "train_accuracy": 0.9666481481481481,
+      "validation_loss": 0.25503618439038594,
+      "validation_accuracy": 0.9239166666666667
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.05854925544835903,
+      "train_accuracy": 0.9804907407407407,
+      "validation_loss": 0.29463983575503033,
+      "validation_accuracy": 0.9199166666666667
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.027636555311028606,
+      "train_accuracy": 0.9919351851851852,
+      "validation_loss": 0.3248406709829966,
+      "validation_accuracy": 0.9205
+    }
+  ],
+  "Extended CNN (noise augmentation)": [
+    {
+      "epoch": 1,
+      "train_loss": 0.40761812051137286,
+      "train_accuracy": 0.8569907407407408,
+      "validation_loss": 0.23601389034589132,
+      "validation_accuracy": 0.9224166666666667
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.17233451468414732,
+      "train_accuracy": 0.942925925925926,
+      "validation_loss": 0.22809303812185924,
+      "validation_accuracy": 0.9241666666666667
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.10360976749658585,
+      "train_accuracy": 0.9656481481481481,
+      "validation_loss": 0.253891783118248,
+      "validation_accuracy": 0.9248333333333333
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06127793188558685,
+      "train_accuracy": 0.9797962962962963,
+      "validation_loss": 0.29152426274617516,
+      "validation_accuracy": 0.9203333333333333
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03108751166280773,
+      "train_accuracy": 0.9906944444444444,
+      "validation_loss": 0.3171576198736827,
+      "validation_accuracy": 0.92025
+    }
+  ]
+}
