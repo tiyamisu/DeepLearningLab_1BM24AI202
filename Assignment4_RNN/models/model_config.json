@@ -1,0 +1,31 @@
+{
+  "input_size": 13,
+  "hidden_size": 64,
+  "output_size": 10,
+  "activation": "tanh",
+  "optimizer": "NumPy Adam",
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "max_epochs": 50,
+  "patience": 7,
+  "gradient_clip_norm": 5.0,
+  "seed": 42,
+  "loss": "mean softmax cross-entropy",
+  "normalization": "provided training-derived stats; input arrays are already normalized",
+  "parameter_count": 5642,
+  "class_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9
+  },
+  "best_epoch": 42,
+  "best_validation_accuracy": 0.8740740740740741,
+  "best_validation_loss": 0.49062679939799836
+}

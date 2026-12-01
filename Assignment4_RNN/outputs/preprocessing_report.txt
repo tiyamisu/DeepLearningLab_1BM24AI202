@@ -1,0 +1,21 @@
+FSDD PREPROCESSING REPORT
+WAV files found: 3000
+Filename-parseable recordings: 3000
+Audio files inspected successfully: 3000
+MFCC successfully processed: 3000
+Failed files: 0
+Official split: indices 0-4 test; indices 5-49 development (verified across every digit-speaker pair).
+Train/validation/test sizes: 2160/540/300
+Sample rates: {8000: 3000}
+Channels: {1: 3000}
+Audio data types: {'int16': 3000}
+Duration min/mean/median/max seconds: 0.143500/0.437434/0.419813/2.282750
+Digit counts: {0: 300, 1: 300, 2: 300, 3: 300, 4: 300, 5: 300, 6: 300, 7: 300, 8: 300, 9: 300}
+Speaker counts: {'george': 500, 'jackson': 500, 'lucas': 500, 'nicolas': 500, 'theo': 500, 'yweweler': 500}
+MFCC: 13 coefficients, 40 Mel bands, 25 ms frame, 10 ms hop, target 8000 Hz, FFT 256
+MFCC frames min/mean/max: 15/44.25/229
+Normalization fitted only on training data; zero-variance coefficients: []
+Serialized train/validation/test NPZ reload, shape, finite-value, mask, and zero-padding checks: PASS
+Train/test overlap check: PASS
+Failed-file details:
+  None

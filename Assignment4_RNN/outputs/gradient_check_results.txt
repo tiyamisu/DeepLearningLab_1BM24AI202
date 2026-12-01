@@ -1,0 +1,14 @@
+NUMPY RNN BPTT GRADIENT CHECK
+Seed: 2026 | epsilon: 1e-05 | tolerance: 1e-05
+Synthetic variable-length batch: X=(3, 4, 2), hidden=3, classes=3, lengths=[4, 2, 3].
+Padded input values were deliberately nonzero; the valid-prefix mask must exclude them.
+Mean loss: 1.27716759215
+
+Group | elements | max abs error | mean abs error | max rel error | mean rel error | status
+W_xh | 6 | 1.588e-11 | 8.049e-12 | 1.876e-10 | 9.558e-11 | PASS
+W_hh | 9 | 1.477e-11 | 7.245e-12 | 4.440e-10 | 7.822e-11 | PASS
+b_h | 3 | 3.462e-10 | 1.262e-10 | 5.076e-09 | 1.742e-09 | PASS
+W_hy | 9 | 1.428e-11 | 5.873e-12 | 3.051e-10 | 1.184e-10 | PASS
+b_y | 3 | 1.589e-11 | 1.110e-11 | 1.735e-10 | 1.335e-10 | PASS
+
+OVERALL: PASS
